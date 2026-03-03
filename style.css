@@ -1,0 +1,25 @@
+body{
+    background-color: darksalmon;
+}
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;color: chocolate;
+}
+h2{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;color: chocolate;
+}
+a{
+    color: rgb(66, 51, 11);
+}
+nav ul{
+    background-color: rgb(196, 55, 4);
+    border-width: 3px;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: bisque;
+    padding: 10px;
+}
+nav ul li{
+    list-style-type: none;
+    display: inline;
+    margin-left: 10px ;
+}
